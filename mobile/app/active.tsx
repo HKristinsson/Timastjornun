@@ -12,6 +12,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { supabase } from "@/lib/supabase";
 import { getCurrentFix } from "@/lib/location";
 import { stopProjectGeofence } from "@/lib/geofence";
+import GradientBg from "@/components/GradientBg";
 
 interface ActiveEntry {
   id: string;
@@ -154,6 +155,7 @@ export default function Active() {
   const warning = graceLeft != null;
 
   return (
+    <GradientBg>
     <View style={[styles.container, warning && styles.containerWarn]}>
       {/* Skráningin heldur áfram í bakgrunni — notandinn er frjáls um appið */}
       <View style={styles.topBar}>
@@ -164,7 +166,7 @@ export default function Active() {
           style={{ flexDirection: "row", alignItems: "center", gap: 5 }}
           onPress={() => router.push("/messages")}
         >
-          <Ionicons name="chatbubbles" size={17} color="#2563eb" />
+          <Ionicons name="chatbubbles" size={17} color="#558ED2" />
           <Text style={styles.topLink}>Skilaboð</Text>
         </TouchableOpacity>
       </View>
@@ -217,6 +219,7 @@ export default function Active() {
         )}
       </TouchableOpacity>
     </View>
+    </GradientBg>
   );
 }
 
@@ -228,23 +231,23 @@ function fmt(totalSec: number): string {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 24, paddingTop: 60, alignItems: "center", backgroundColor: "#f8fafc" },
+  container: { flex: 1, padding: 24, paddingTop: 60, alignItems: "center" },
   topBar: {
     flexDirection: "row",
     justifyContent: "space-between",
     alignSelf: "stretch",
     marginBottom: 20,
   },
-  topLink: { color: "#2563eb", fontSize: 16, fontWeight: "600" },
+  topLink: { color: "#558ED2", fontSize: 16, fontWeight: "600" },
   containerWarn: { backgroundColor: "#fff7ed" },
   center: { flex: 1, justifyContent: "center", alignItems: "center" },
-  label: { fontSize: 12, color: "#94a3b8", fontWeight: "700" },
+  label: { fontSize: 12, color: "#9FB3CC", fontWeight: "700" },
   project: { fontSize: 20, fontWeight: "600", marginTop: 8 },
-  task: { fontSize: 15, fontWeight: "600", color: "#2563eb", marginTop: 4 },
+  task: { fontSize: 15, fontWeight: "600", color: "#558ED2", marginTop: 4 },
   timer: { fontSize: 56, fontWeight: "200", marginVertical: 24, fontVariant: ["tabular-nums"] },
   status: { fontSize: 16, color: "#16a34a" },
-  muted: { color: "#94a3b8", marginTop: 8 },
-  warnBox: { backgroundColor: "#fff", borderRadius: 14, padding: 20, alignItems: "center", borderWidth: 1, borderColor: "#fdba74" },
+  muted: { color: "#9FB3CC", marginTop: 8 },
+  warnBox: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 20, alignItems: "center", borderWidth: 1, borderColor: "#fdba74" },
   warnTitle: { fontSize: 18, fontWeight: "700", color: "#ea580c" },
   warnText: { color: "#9a3412", marginTop: 6, textAlign: "center" },
   checkout: {

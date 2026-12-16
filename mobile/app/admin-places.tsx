@@ -193,7 +193,7 @@ export default function AdminPlaces() {
             </MapView>
           </View>
           <TouchableOpacity style={styles.myLocation} onPress={useMyLocation}>
-            <Ionicons name="locate" size={16} color="#2563eb" />
+            <Ionicons name="locate" size={16} color="#558ED2" />
             <Text style={styles.myLocationText}>Nota mína staðsetningu</Text>
           </TouchableOpacity>
 
@@ -269,7 +269,7 @@ export default function AdminPlaces() {
                 <Ionicons
                   name={p.active ? "eye-outline" : "eye-off-outline"}
                   size={17}
-                  color={p.active ? "#16a34a" : "#94a3b8"}
+                  color={p.active ? "#16a34a" : "#9FB3CC"}
                 />
               </TouchableOpacity>
               <TouchableOpacity onPress={() => remove(p)} style={styles.iconButton}>
@@ -281,7 +281,7 @@ export default function AdminPlaces() {
               <View style={styles.visitsBox}>
                 <Text style={styles.visitsTitle}>Síðustu 30 dagar</Text>
                 {visitsLoading ? (
-                  <ActivityIndicator color="#2563eb" />
+                  <ActivityIndicator color="#558ED2" />
                 ) : !visits || visits.length === 0 ? (
                   <Text style={styles.muted}>Engar heimsóknir á tímabilinu.</Text>
                 ) : (
@@ -304,11 +304,11 @@ export default function AdminPlaces() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 10 },
-  muted: { color: "#94a3b8", fontSize: 13.5, lineHeight: 19 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 10 },
+  muted: { color: "#9FB3CC", fontSize: 13.5, lineHeight: 19 },
   newButton: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 14,
     padding: 16,
     marginBottom: 18,
@@ -316,34 +316,34 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 12,
   },
-  newButtonText: { fontSize: 16, fontWeight: "700", color: "#2563eb" },
+  newButtonText: { fontSize: 16, fontWeight: "700", color: "#558ED2" },
   createHeader: { flexDirection: "row", alignItems: "center", gap: 12, marginBottom: 4 },
-  createTitle: { fontSize: 17, fontWeight: "700", color: "#0f172a" },
-  label: { fontWeight: "600", color: "#334155", marginBottom: 6, marginTop: 12 },
+  createTitle: { fontSize: 17, fontWeight: "700", color: "#2F5F9E" },
+  label: { fontWeight: "600", color: "#4F4C4C", marginBottom: 6, marginTop: 12 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     fontSize: 15,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
   mapWrap: { height: 220, borderRadius: 12, overflow: "hidden" },
   myLocation: {
     marginTop: 8,
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     paddingVertical: 11,
     alignItems: "center",
     justifyContent: "center",
     flexDirection: "row",
     gap: 6,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
-  myLocationText: { color: "#2563eb", fontWeight: "600", fontSize: 14 },
+  myLocationText: { color: "#558ED2", fontWeight: "600", fontSize: 14 },
   button: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",
@@ -355,33 +355,33 @@ const styles = StyleSheet.create({
   buttonText: { color: "#fff", fontWeight: "700", fontSize: 16 },
   disabled: { opacity: 0.5 },
   cancelLink: { alignItems: "center", paddingVertical: 12 },
-  cancelText: { color: "#64748b", fontWeight: "600" },
-  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#334155", marginBottom: 8 },
+  cancelText: { color: "#6B7C93", fontWeight: "600" },
+  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#4F4C4C", marginBottom: 8 },
   rowTop: { flexDirection: "row", alignItems: "center", gap: 8 },
-  placeName: { fontSize: 15.5, fontWeight: "600", color: "#0f172a" },
-  placeSub: { fontSize: 12, color: "#94a3b8", marginTop: 2 },
+  placeName: { fontSize: 15.5, fontWeight: "600", color: "#2F5F9E" },
+  placeSub: { fontSize: 12, color: "#9FB3CC", marginTop: 2 },
   visitsButton: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 9,
     paddingVertical: 7,
     paddingHorizontal: 11,
   },
-  visitsButtonActive: { backgroundColor: "#2563eb", borderColor: "#2563eb" },
-  visitsButtonText: { color: "#334155", fontWeight: "600", fontSize: 12.5 },
+  visitsButtonActive: { backgroundColor: "#558ED2", borderColor: "#558ED2" },
+  visitsButtonText: { color: "#4F4C4C", fontWeight: "600", fontSize: 12.5 },
   iconButton: { padding: 6 },
   visitsBox: {
     marginTop: 12,
     borderTopWidth: 1,
-    borderTopColor: "#f1f5f9",
+    borderTopColor: "#EEF4FB",
     paddingTop: 10,
   },
-  visitsTitle: { fontSize: 12, fontWeight: "700", color: "#94a3b8", marginBottom: 6 },
+  visitsTitle: { fontSize: 12, fontWeight: "700", color: "#9FB3CC", marginBottom: 6 },
   visitRow: {
     flexDirection: "row",
     justifyContent: "space-between",
     paddingVertical: 5,
   },
-  visitName: { fontSize: 14, color: "#0f172a", fontWeight: "500" },
-  visitStats: { fontSize: 14, color: "#2563eb", fontWeight: "700" },
+  visitName: { fontSize: 14, color: "#2F5F9E", fontWeight: "500" },
+  visitStats: { fontSize: 14, color: "#558ED2", fontWeight: "700" },
 });

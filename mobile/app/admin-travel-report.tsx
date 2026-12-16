@@ -104,7 +104,7 @@ export default function AdminTravelReport() {
       </View>
 
       {loading ? (
-        <ActivityIndicator color="#2563eb" style={{ marginTop: 30 }} />
+        <ActivityIndicator color="#558ED2" style={{ marginTop: 30 }} />
       ) : rows.length === 0 ? (
         <View style={styles.card}>
           <View style={{ alignItems: "center", gap: 10 }}>
@@ -150,7 +150,7 @@ export default function AdminTravelReport() {
 
             <View style={styles.statRow}>
               <View style={styles.statIcon}>
-                <Ionicons name="help-circle-outline" size={15} color="#94a3b8" />
+                <Ionicons name="help-circle-outline" size={15} color="#9FB3CC" />
               </View>
               <Text style={styles.statLabel}>Óskráðir staðir</Text>
               <Text style={styles.statValue}>
@@ -166,40 +166,40 @@ export default function AdminTravelReport() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
   periodRow: { flexDirection: "row", gap: 8, marginBottom: 14 },
   periodChip: {
     flex: 1,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 10,
     paddingVertical: 10,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
   },
-  periodChipActive: { backgroundColor: "#2563eb", borderColor: "#2563eb" },
-  periodText: { fontWeight: "600", color: "#64748b", fontSize: 13.5 },
+  periodChipActive: { backgroundColor: "#558ED2", borderColor: "#558ED2" },
+  periodText: { fontWeight: "600", color: "#6B7C93", fontSize: 13.5 },
   periodTextActive: { color: "#fff" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 10 },
-  muted: { color: "#94a3b8", fontSize: 13.5, textAlign: "center", lineHeight: 19 },
-  name: { fontSize: 16, fontWeight: "700", color: "#0f172a" },
-  total: { fontSize: 13, color: "#64748b", marginTop: 2, marginBottom: 10 },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 10 },
+  muted: { color: "#9FB3CC", fontSize: 13.5, textAlign: "center", lineHeight: 19 },
+  name: { fontSize: 16, fontWeight: "700", color: "#2F5F9E" },
+  total: { fontSize: 13, color: "#6B7C93", marginTop: 2, marginBottom: 10 },
   statRow: {
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
     paddingVertical: 6,
     borderTopWidth: 1,
-    borderTopColor: "#f8fafc",
+    borderTopColor: "#F5F9FD",
   },
   statIcon: {
     width: 26,
     height: 26,
     borderRadius: 13,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
     alignItems: "center",
     justifyContent: "center",
   },
-  statLabel: { flex: 1, fontSize: 13.5, color: "#334155", fontWeight: "500" },
-  statValue: { fontSize: 12.5, color: "#0f172a", fontWeight: "700" },
+  statLabel: { flex: 1, fontSize: 13.5, color: "#4F4C4C", fontWeight: "500" },
+  statValue: { fontSize: 12.5, color: "#2F5F9E", fontWeight: "700" },
 });

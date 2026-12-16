@@ -27,6 +27,7 @@ import { startProjectGeofence } from "@/lib/geofence";
 import { startTracking, stopTracking } from "@/lib/tracking";
 import TaskPicker, { type ProjectTask } from "@/components/TaskPicker";
 import ThemeIcon from "@/components/ThemeIcon";
+import GradientBg from "@/components/GradientBg";
 
 interface ActiveEntry {
   id: string;
@@ -167,14 +168,16 @@ export default function Projects() {
 
   if (loading) {
     return (
-      <View style={styles.center}>
-        <ActivityIndicator />
-      </View>
+      <GradientBg>
+        <View style={styles.center}>
+          <ActivityIndicator color="#558ED2" />
+        </View>
+      </GradientBg>
     );
   }
 
   return (
-    <>
+    <GradientBg>
     {taskProject && (
       <TaskPicker
         visible
@@ -251,7 +254,7 @@ export default function Projects() {
             <Ionicons
               name="location"
               size={14}
-              color={item.inside ? "#16a34a" : "#64748b"}
+              color={item.inside ? "#16a34a" : "#6B7C93"}
             />
             <Text style={item.inside ? styles.inside : styles.outside}>
               {item.dist == null
@@ -286,7 +289,7 @@ export default function Projects() {
         </View>
       )}
     />
-    </>
+    </GradientBg>
   );
 }
 
@@ -300,7 +303,7 @@ function translateError(msg: string): string {
 
 const styles = StyleSheet.create({
   center: { flex: 1, justifyContent: "center", alignItems: "center" },
-  list: { backgroundColor: "#f1f5f9", padding: 16 },
+  list: { backgroundColor: "transparent", padding: 16 },
   headerRow: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -308,10 +311,10 @@ const styles = StyleSheet.create({
     marginBottom: 16,
     marginTop: 40,
   },
-  title: { fontSize: 24, fontWeight: "800", color: "#0f172a" },
-  signout: { color: "#64748b" },
-  muted: { color: "#94a3b8", textAlign: "center", marginTop: 40 },
-  gpsHint: { color: "#94a3b8", fontSize: 13, marginBottom: 10 },
+  title: { fontSize: 24, fontWeight: "800", color: "#2F5F9E" },
+  signout: { color: "#6B7C93" },
+  muted: { color: "#9FB3CC", textAlign: "center", marginTop: 40 },
+  gpsHint: { color: "#9FB3CC", fontSize: 13, marginBottom: 10 },
   activeCard: {
     backgroundColor: "#dc2626",
     borderRadius: 16,
@@ -326,14 +329,16 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 4 },
     elevation: 5,
   },
-  activeDot: { width: 12, height: 12, borderRadius: 6, backgroundColor: "#fff" },
+  activeDot: { width: 12, height: 12, borderRadius: 6, backgroundColor: "rgba(255,255,255,0.82)" },
   activeTitle: { color: "#fecaca", fontSize: 11, fontWeight: "700", letterSpacing: 0.5 },
   activeProject: { color: "#fff", fontSize: 17, fontWeight: "700", marginTop: 2 },
   activeTask: { color: "#fee2e2", fontSize: 14, fontWeight: "600", marginTop: 2 },
   activeTime: { color: "#fee2e2", fontSize: 14 },
   activeChev: { color: "#fecaca", fontSize: 28 },
   sickRow: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
     borderRadius: 14,
     padding: 16,
     marginBottom: 12,
@@ -341,16 +346,27 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 10,
   },
-  sickTitle: { fontSize: 16, fontWeight: "600", color: "#0f172a" },
-  sickSub: { fontSize: 13, color: "#64748b", marginTop: 2 },
-  chev: { fontSize: 22, color: "#cbd5e1" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 12 },
+  sickTitle: { fontSize: 16, fontWeight: "600", color: "#2F5F9E" },
+  sickSub: { fontSize: 13, color: "#6B7C93", marginTop: 2 },
+  chev: { fontSize: 22, color: "#BDD5F0" },
+  card: {
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
+    borderRadius: 14,
+    padding: 16,
+    marginBottom: 12,
+    shadowColor: "#2F5F9E",
+    shadowOpacity: 0.08,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 4 },
+  },
   cardInside: { borderWidth: 2, borderColor: "#16a34a" },
   projName: { fontSize: 16, fontWeight: "600" },
-  addr: { color: "#64748b", marginTop: 2 },
+  addr: { color: "#6B7C93", marginTop: 2 },
   inside: { color: "#16a34a" },
-  outside: { color: "#64748b" },
-  activeNote: { color: "#94a3b8", marginTop: 10, fontSize: 13 },
+  outside: { color: "#6B7C93" },
+  activeNote: { color: "#9FB3CC", marginTop: 10, fontSize: 13 },
   button: {
     backgroundColor: "#16a34a",
     borderRadius: 10,

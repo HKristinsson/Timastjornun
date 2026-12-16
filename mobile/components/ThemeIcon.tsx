@@ -12,7 +12,7 @@ interface Props {
   color?: string;
 }
 
-export default function ThemeIcon({ name, size = 44, color = "#2563eb" }: Props) {
+export default function ThemeIcon({ name, size = 44, color = "#558ED2" }: Props) {
   return (
     <View
       style={[
@@ -27,7 +27,7 @@ export default function ThemeIcon({ name, size = 44, color = "#2563eb" }: Props)
 
 const styles = StyleSheet.create({
   circle: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#DCE9F8",
     alignItems: "center",
     justifyContent: "center",
   },

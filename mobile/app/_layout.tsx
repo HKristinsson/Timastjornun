@@ -12,7 +12,16 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <StatusBar style="dark" />
-      <Stack screenOptions={{ headerShown: false, headerBackTitle: "Til baka" }}>
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          headerBackTitle: "Til baka",
+          headerTintColor: "#2F5F9E",
+          headerTitleStyle: { fontWeight: "700", color: "#2F5F9E" },
+          headerStyle: { backgroundColor: "#EAF2FB" },
+          headerShadowVisible: false,
+        }}
+      >
         <Stack.Screen name="index" />
         <Stack.Screen name="login" />
         <Stack.Screen name="(tabs)" />

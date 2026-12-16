@@ -29,7 +29,7 @@ interface Entry {
 const STATUS: Record<string, { label: string; color: string }> = {
   active: { label: "Virk", color: "#16a34a" },
   pending: { label: "Í bið", color: "#d97706" },
-  approved: { label: "Samþykkt", color: "#2563eb" },
+  approved: { label: "Samþykkt", color: "#558ED2" },
   rejected: { label: "Hafnað", color: "#dc2626" },
 };
 
@@ -105,7 +105,7 @@ export default function AdminTimes() {
           !loading ? <Text style={styles.muted}>Engar skráningar.</Text> : null
         }
         renderItem={({ item }) => {
-          const s = STATUS[item.status] ?? { label: item.status, color: "#64748b" };
+          const s = STATUS[item.status] ?? { label: item.status, color: "#6B7C93" };
           return (
             <View style={styles.rowWrap}>
             <View style={styles.row}>
@@ -166,22 +166,22 @@ export default function AdminTimes() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
   chips: { flexDirection: "row", gap: 8, padding: 16, paddingBottom: 10 },
   chip: {
     borderRadius: 999,
     paddingVertical: 7,
     paddingHorizontal: 14,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
   },
-  chipActive: { backgroundColor: "#2563eb", borderColor: "#2563eb" },
-  chipText: { fontSize: 13, fontWeight: "600", color: "#64748b" },
+  chipActive: { backgroundColor: "#558ED2", borderColor: "#558ED2" },
+  chipText: { fontSize: 13, fontWeight: "600", color: "#6B7C93" },
   chipTextActive: { color: "#fff" },
-  muted: { color: "#94a3b8", textAlign: "center", marginTop: 40 },
+  muted: { color: "#9FB3CC", textAlign: "center", marginTop: 40 },
   rowWrap: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 12,
     padding: 14,
     marginBottom: 8,
@@ -207,12 +207,12 @@ const styles = StyleSheet.create({
     borderRadius: 9,
     paddingVertical: 8,
     paddingHorizontal: 14,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
   },
   rejectText: { color: "#dc2626", fontWeight: "700", fontSize: 13 },
-  name: { fontSize: 15, fontWeight: "600", color: "#0f172a" },
-  sub: { fontSize: 13, color: "#64748b", marginTop: 1 },
-  date: { fontSize: 12, color: "#94a3b8", marginTop: 3 },
-  hours: { fontSize: 15, fontWeight: "700", color: "#0f172a" },
+  name: { fontSize: 15, fontWeight: "600", color: "#2F5F9E" },
+  sub: { fontSize: 13, color: "#6B7C93", marginTop: 1 },
+  date: { fontSize: 12, color: "#9FB3CC", marginTop: 3 },
+  hours: { fontSize: 15, fontWeight: "700", color: "#2F5F9E" },
   status: { fontSize: 12, fontWeight: "600", marginTop: 3 },
 });

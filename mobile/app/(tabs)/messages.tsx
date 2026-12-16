@@ -11,6 +11,7 @@ import {
 import { useRouter, useFocusEffect } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { Swipeable } from "react-native-gesture-handler";
+import GradientBg from "@/components/GradientBg";
 import {
   listInbox,
   listSent,
@@ -168,6 +169,7 @@ export default function Messages() {
   }
 
   return (
+    <GradientBg>
     <View style={styles.container}>
       <View style={styles.tabs}>
         <TouchableOpacity
@@ -315,16 +317,17 @@ export default function Messages() {
         </TouchableOpacity>
       )}
     </View>
+    </GradientBg>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  tabs: { flexDirection: "row", margin: 16, marginBottom: 8, backgroundColor: "#e2e8f0", borderRadius: 12, padding: 4 },
+  container: { flex: 1, backgroundColor: "transparent" },
+  tabs: { flexDirection: "row", margin: 16, marginBottom: 8, backgroundColor: "#D7E4F4", borderRadius: 12, padding: 4 },
   tab: { flex: 1, paddingVertical: 8, borderRadius: 8, alignItems: "center" },
-  tabActive: { backgroundColor: "#fff" },
-  tabText: { fontWeight: "600", color: "#64748b" },
-  tabTextActive: { color: "#0f172a" },
+  tabActive: { backgroundColor: "rgba(255,255,255,0.82)" },
+  tabText: { fontWeight: "600", color: "#6B7C93" },
+  tabTextActive: { color: "#2F5F9E" },
   selectRow: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -332,7 +335,7 @@ const styles = StyleSheet.create({
     marginHorizontal: 16,
     marginBottom: 8,
   },
-  selectHint: { fontSize: 12, color: "#94a3b8", flex: 1 },
+  selectHint: { fontSize: 12, color: "#9FB3CC", flex: 1 },
   swipeDelete: {
     backgroundColor: "#dc2626",
     justifyContent: "center",
@@ -344,7 +347,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
   },
   swipeRead: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     justifyContent: "center",
     alignItems: "center",
     gap: 3,
@@ -354,43 +357,45 @@ const styles = StyleSheet.create({
     borderRadius: 14,
   },
   swipeText: { color: "#fff", fontWeight: "700", fontSize: 12 },
-  selectToggle: { color: "#2563eb", fontWeight: "700", fontSize: 14, marginLeft: 8 },
-  muted: { color: "#94a3b8", textAlign: "center", marginTop: 40 },
+  selectToggle: { color: "#558ED2", fontWeight: "700", fontSize: 14, marginLeft: 8 },
+  muted: { color: "#9FB3CC", textAlign: "center", marginTop: 40 },
   row: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
     marginHorizontal: 16,
     marginBottom: 8,
     borderRadius: 14,
     padding: 14,
     gap: 10,
   },
-  dot: { width: 10, height: 10, borderRadius: 5, backgroundColor: "#2563eb" },
+  dot: { width: 10, height: 10, borderRadius: 5, backgroundColor: "#558ED2" },
   checkbox: {
     width: 22,
     height: 22,
     borderRadius: 6,
     borderWidth: 1.5,
-    borderColor: "#cbd5e1",
+    borderColor: "#BDD5F0",
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
   },
   checkboxOn: { backgroundColor: "#dc2626", borderColor: "#dc2626" },
   checkmark: { color: "#fff", fontWeight: "800", fontSize: 13 },
   rowBody: { flex: 1, minWidth: 0 },
   rowTop: { flexDirection: "row", justifyContent: "space-between", gap: 8 },
-  sender: { flex: 1, fontSize: 15, color: "#334155" },
-  bold: { fontWeight: "700", color: "#0f172a" },
-  time: { fontSize: 12, color: "#94a3b8" },
-  subject: { marginTop: 2, fontSize: 14, color: "#64748b" },
-  status: { marginTop: 4, fontSize: 12, color: "#94a3b8" },
+  sender: { flex: 1, fontSize: 15, color: "#4F4C4C" },
+  bold: { fontWeight: "700", color: "#2F5F9E" },
+  time: { fontSize: 12, color: "#9FB3CC" },
+  subject: { marginTop: 2, fontSize: 14, color: "#6B7C93" },
+  status: { marginTop: 4, fontSize: 12, color: "#9FB3CC" },
   fab: {
     position: "absolute",
     bottom: 24,
     right: 20,
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 24,
     paddingHorizontal: 20,
     paddingVertical: 14,

@@ -132,7 +132,7 @@ export default function AdminProjects() {
               <Switch
                 value={p.open_access}
                 onValueChange={() => toggleOpen(p)}
-                trackColor={{ true: "#2563eb", false: "#cbd5e1" }}
+                trackColor={{ true: "#558ED2", false: "#BDD5F0" }}
               />
             </View>
           </View>
@@ -175,9 +175,9 @@ export default function AdminProjects() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
   newButton: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 14,
     padding: 16,
     marginBottom: 18,
@@ -185,13 +185,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 12,
   },
-  newButtonText: { fontSize: 16, fontWeight: "700", color: "#2563eb" },
-  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#334155", marginBottom: 8 },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 10 },
-  muted: { color: "#94a3b8" },
+  newButtonText: { fontSize: 16, fontWeight: "700", color: "#558ED2" },
+  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#4F4C4C", marginBottom: 8 },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 10 },
+  muted: { color: "#9FB3CC" },
   rowTop: { flexDirection: "row", alignItems: "center", gap: 10 },
-  projName: { fontSize: 16, fontWeight: "600", color: "#0f172a" },
-  addr: { color: "#64748b", marginTop: 2, fontSize: 13 },
+  projName: { fontSize: 16, fontWeight: "600", color: "#2F5F9E" },
+  addr: { color: "#6B7C93", marginTop: 2, fontSize: 13 },
   closeButton: {
     borderWidth: 1,
     borderColor: "#fecaca",
@@ -213,10 +213,10 @@ const styles = StyleSheet.create({
     gap: 10,
     marginTop: 12,
     borderTopWidth: 1,
-    borderTopColor: "#f1f5f9",
+    borderTopColor: "#EEF4FB",
     paddingTop: 10,
   },
-  openLabel: { flex: 1, fontSize: 13, color: "#64748b" },
+  openLabel: { flex: 1, fontSize: 13, color: "#6B7C93" },
   inactiveToggle: { alignItems: "center", paddingVertical: 12 },
-  inactiveToggleText: { color: "#2563eb", fontWeight: "600", fontSize: 14 },
+  inactiveToggleText: { color: "#558ED2", fontWeight: "600", fontSize: 14 },
 });

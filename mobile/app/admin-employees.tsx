@@ -296,7 +296,7 @@ export default function AdminEmployees() {
             <Switch
               value={makeAdmin}
               onValueChange={setMakeAdmin}
-              trackColor={{ true: "#2563eb", false: "#cbd5e1" }}
+              trackColor={{ true: "#558ED2", false: "#BDD5F0" }}
             />
           </View>
 
@@ -364,12 +364,12 @@ export default function AdminEmployees() {
                       {e.email ?? "Ekkert netfang"}
                       {e.status !== "active" ? " · óvirkur" : ""}
                     </Text>
-                    <Ionicons name="footsteps-outline" size={12} color="#94a3b8" />
+                    <Ionicons name="footsteps-outline" size={12} color="#9FB3CC" />
                   </View>
                 </View>
               </TouchableOpacity>
               <TouchableOpacity onPress={() => openEdit(e)} style={styles.editButton}>
-                <Ionicons name="pencil-outline" size={17} color="#2563eb" />
+                <Ionicons name="pencil-outline" size={17} color="#558ED2" />
               </TouchableOpacity>
             </View>
           ))
@@ -422,7 +422,7 @@ export default function AdminEmployees() {
                 value={editAdmin}
                 onValueChange={setEditAdmin}
                 disabled={!editFor?.has_login}
-                trackColor={{ true: "#2563eb", false: "#cbd5e1" }}
+                trackColor={{ true: "#558ED2", false: "#BDD5F0" }}
               />
             </View>
 
@@ -451,12 +451,12 @@ export default function AdminEmployees() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 12 },
-  muted: { color: "#94a3b8" },
-  hint: { color: "#94a3b8", fontSize: 12.5, lineHeight: 17, marginTop: 2 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 12 },
+  muted: { color: "#9FB3CC" },
+  hint: { color: "#9FB3CC", fontSize: 12.5, lineHeight: 17, marginTop: 2 },
   newButton: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 14,
     padding: 16,
     marginBottom: 18,
@@ -464,41 +464,41 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 12,
   },
-  newButtonText: { fontSize: 16, fontWeight: "700", color: "#2563eb" },
+  newButtonText: { fontSize: 16, fontWeight: "700", color: "#558ED2" },
   createHeader: { flexDirection: "row", alignItems: "center", gap: 12, marginBottom: 4 },
-  createTitle: { fontSize: 17, fontWeight: "700", color: "#0f172a" },
-  label: { fontWeight: "600", color: "#334155", marginBottom: 6, marginTop: 12 },
+  createTitle: { fontSize: 17, fontWeight: "700", color: "#2F5F9E" },
+  label: { fontWeight: "600", color: "#4F4C4C", marginBottom: 6, marginTop: 12 },
   emailRow: { flexDirection: "row", alignItems: "center", gap: 6 },
   domainBox: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#DCE9F8",
     borderRadius: 10,
     paddingVertical: 13,
     paddingHorizontal: 12,
   },
-  domainText: { color: "#2563eb", fontWeight: "700", fontSize: 14 },
+  domainText: { color: "#558ED2", fontWeight: "700", fontSize: 14 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     fontSize: 15,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
   adminRow: {
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
     marginTop: 16,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 12,
     padding: 14,
   },
-  adminTitle: { fontWeight: "700", color: "#0f172a", fontSize: 15 },
-  adminSub: { color: "#64748b", fontSize: 12.5, marginTop: 3 },
+  adminTitle: { fontWeight: "700", color: "#2F5F9E", fontSize: 15 },
+  adminSub: { color: "#6B7C93", fontSize: 12.5, marginTop: 3 },
   button: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",
@@ -507,12 +507,12 @@ const styles = StyleSheet.create({
   buttonText: { color: "#fff", fontWeight: "700", fontSize: 16 },
   disabled: { opacity: 0.5 },
   cancelLink: { alignItems: "center", paddingVertical: 12 },
-  cancelText: { color: "#64748b", fontWeight: "600" },
-  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#334155", marginBottom: 8 },
+  cancelText: { color: "#6B7C93", fontWeight: "600" },
+  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#4F4C4C", marginBottom: 8 },
   row: { flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 9 },
   rowBody: { flex: 1, flexDirection: "row", alignItems: "center", gap: 12, minWidth: 0 },
   editButton: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#DCE9F8",
     borderRadius: 10,
     padding: 8,
   },
@@ -522,23 +522,23 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     padding: 24,
   },
-  modalSheet: { backgroundColor: "#fff", borderRadius: 18, padding: 20 },
-  modalTitle: { fontSize: 17, fontWeight: "700", color: "#0f172a" },
-  rowBorder: { borderTopWidth: 1, borderTopColor: "#f1f5f9" },
-  avatar: { width: 40, height: 40, borderRadius: 20, backgroundColor: "#e2e8f0" },
+  modalSheet: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 18, padding: 20 },
+  modalTitle: { fontSize: 17, fontWeight: "700", color: "#2F5F9E" },
+  rowBorder: { borderTopWidth: 1, borderTopColor: "#EEF4FB" },
+  avatar: { width: 40, height: 40, borderRadius: 20, backgroundColor: "#D7E4F4" },
   avatarFallback: {
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
   },
   avatarText: { color: "#fff", fontWeight: "700", fontSize: 13 },
-  name: { fontSize: 15, fontWeight: "600", color: "#0f172a", flexShrink: 1 },
+  name: { fontSize: 15, fontWeight: "600", color: "#2F5F9E", flexShrink: 1 },
   adminBadge: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#DCE9F8",
     borderRadius: 6,
     paddingHorizontal: 6,
     paddingVertical: 2,
   },
-  adminBadgeText: { color: "#2563eb", fontSize: 10.5, fontWeight: "700" },
-  sub: { fontSize: 13, color: "#64748b", marginTop: 1 },
+  adminBadgeText: { color: "#558ED2", fontSize: 10.5, fontWeight: "700" },
+  sub: { fontSize: 13, color: "#6B7C93", marginTop: 1 },
 });

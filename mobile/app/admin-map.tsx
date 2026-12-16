@@ -153,7 +153,7 @@ export default function AdminMap() {
         <TouchableOpacity style={styles.backButton} onPress={() => router.back()}>
           <Text style={styles.backText}>‹ Til baka</Text>
         </TouchableOpacity>
-        {loading && <ActivityIndicator color="#2563eb" />}
+        {loading && <ActivityIndicator color="#558ED2" />}
       </View>
 
       {closed && (
@@ -215,7 +215,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   backButton: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 12,
     paddingVertical: 9,
     paddingHorizontal: 14,
@@ -225,12 +225,12 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     elevation: 3,
   },
-  backText: { color: "#2563eb", fontWeight: "700", fontSize: 15 },
+  backText: { color: "#558ED2", fontWeight: "700", fontSize: 15 },
   marker: {
     width: 38,
     height: 38,
     borderRadius: 19,
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderWidth: 3,
     borderColor: "#fff",
     alignItems: "center",
@@ -242,7 +242,7 @@ const styles = StyleSheet.create({
     elevation: 4,
   },
   markerOutside: { backgroundColor: "#f59e0b" },
-  markerPresence: { backgroundColor: "#64748b" },
+  markerPresence: { backgroundColor: "#6B7C93" },
   markerText: { color: "#fff", fontWeight: "800", fontSize: 12 },
   notice: {
     position: "absolute",
@@ -262,7 +262,7 @@ const styles = StyleSheet.create({
     bottom: 30,
     left: 16,
     right: 16,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 18,
     padding: 14,
     flexDirection: "row",
@@ -274,15 +274,15 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 4 },
     elevation: 6,
   },
-  photo: { width: 68, height: 68, borderRadius: 14, backgroundColor: "#e2e8f0" },
+  photo: { width: 68, height: 68, borderRadius: 14, backgroundColor: "#D7E4F4" },
   photoFallback: {
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
   },
   photoInitials: { color: "#fff", fontWeight: "800", fontSize: 20 },
-  cardName: { fontSize: 17, fontWeight: "700", color: "#0f172a" },
-  cardSub: { fontSize: 14, color: "#475569", marginTop: 2 },
-  cardMeta: { fontSize: 12, color: "#94a3b8", marginTop: 3 },
-  close: { fontSize: 18, color: "#94a3b8", padding: 6 },
+  cardName: { fontSize: 17, fontWeight: "700", color: "#2F5F9E" },
+  cardSub: { fontSize: 14, color: "#4F4C4C", marginTop: 2 },
+  cardMeta: { fontSize: 12, color: "#9FB3CC", marginTop: 3 },
+  close: { fontSize: 18, color: "#9FB3CC", padding: 6 },
 });

@@ -102,7 +102,7 @@ export default function AdminTrack() {
         <Text style={styles.name}>{name}</Text>
         <View style={styles.dateRow}>
           <TouchableOpacity style={styles.dateButton} onPress={() => shiftDay(-1)}>
-            <Ionicons name="chevron-back" size={18} color="#2563eb" />
+            <Ionicons name="chevron-back" size={18} color="#558ED2" />
           </TouchableOpacity>
           <Text style={styles.dateText}>
             {date.toLocaleDateString("is-IS", {
@@ -117,7 +117,7 @@ export default function AdminTrack() {
             disabled={isToday}
             onPress={() => shiftDay(1)}
           >
-            <Ionicons name="chevron-forward" size={18} color="#2563eb" />
+            <Ionicons name="chevron-forward" size={18} color="#558ED2" />
           </TouchableOpacity>
         </View>
       </View>
@@ -127,7 +127,7 @@ export default function AdminTrack() {
           {points.length > 1 && (
             <Polyline
               coordinates={points.map((p) => ({ latitude: p.lat, longitude: p.lng }))}
-              strokeColor="#2563eb"
+              strokeColor="#558ED2"
               strokeWidth={3}
             />
           )}
@@ -146,7 +146,7 @@ export default function AdminTrack() {
         </MapView>
         {loading && (
           <View style={styles.loadingOverlay}>
-            <ActivityIndicator color="#2563eb" />
+            <ActivityIndicator color="#558ED2" />
           </View>
         )}
       </View>
@@ -207,15 +207,15 @@ export default function AdminTrack() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
   header: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     paddingHorizontal: 16,
     paddingVertical: 12,
     borderBottomWidth: 1,
-    borderBottomColor: "#e2e8f0",
+    borderBottomColor: "#D7E4F4",
   },
-  name: { fontSize: 17, fontWeight: "700", color: "#0f172a" },
+  name: { fontSize: 17, fontWeight: "700", color: "#2F5F9E" },
   dateRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -223,17 +223,17 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
   dateButton: {
-    backgroundColor: "#eff6ff",
+    backgroundColor: "#DCE9F8",
     borderRadius: 10,
     padding: 8,
   },
-  dateText: { fontSize: 15, fontWeight: "600", color: "#334155" },
+  dateText: { fontSize: 15, fontWeight: "600", color: "#4F4C4C" },
   mapWrap: { height: 300 },
   loadingOverlay: {
     position: "absolute",
     top: 12,
     right: 12,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 10,
     padding: 8,
   },
@@ -249,21 +249,21 @@ const styles = StyleSheet.create({
   },
   stopMarkerText: { color: "#fff", fontWeight: "800", fontSize: 12 },
   list: { flex: 1 },
-  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#334155", marginBottom: 10 },
+  sectionTitle: { fontSize: 14, fontWeight: "700", color: "#4F4C4C", marginBottom: 10 },
   emptyCard: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 14,
     padding: 20,
     alignItems: "center",
     gap: 10,
   },
-  emptyText: { color: "#64748b", fontSize: 13.5, textAlign: "center", lineHeight: 19 },
-  muted: { color: "#94a3b8", fontSize: 13.5 },
+  emptyText: { color: "#6B7C93", fontSize: 13.5, textAlign: "center", lineHeight: 19 },
+  muted: { color: "#9FB3CC", fontSize: 13.5 },
   stopRow: {
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
     borderRadius: 12,
     padding: 13,
     marginBottom: 8,
@@ -277,8 +277,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   stopNumText: { color: "#fff", fontWeight: "800", fontSize: 12 },
-  stopTime: { fontSize: 15, fontWeight: "600", color: "#0f172a" },
-  stopCoords: { fontSize: 12, color: "#94a3b8", marginTop: 1 },
+  stopTime: { fontSize: 15, fontWeight: "600", color: "#2F5F9E" },
+  stopCoords: { fontSize: 12, color: "#9FB3CC", marginTop: 1 },
   stopPlace: { fontSize: 13, color: "#f59e0b", fontWeight: "600", marginTop: 1 },
-  stopDuration: { fontSize: 14, fontWeight: "700", color: "#2563eb" },
+  stopDuration: { fontSize: 14, fontWeight: "700", color: "#558ED2" },
 });

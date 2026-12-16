@@ -185,7 +185,7 @@ export default function ReadMessage() {
                   onPress={() => a.url && Linking.openURL(a.url)}
                 >
                   <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
-                    <Ionicons name="attach" size={16} color="#2563eb" />
+                    <Ionicons name="attach" size={16} color="#558ED2" />
                     <Text style={styles.attFileName}>{a.filename}</Text>
                   </View>
                 </TouchableOpacity>
@@ -246,11 +246,11 @@ export default function ReadMessage() {
           )}
           <View style={{ flexDirection: "row", gap: 8, marginTop: 10 }}>
             <TouchableOpacity style={styles.attachButton} onPress={takePhoto}>
-              <Ionicons name="camera" size={16} color="#334155" />
+              <Ionicons name="camera" size={16} color="#4F4C4C" />
               <Text style={styles.attachButtonText}>Taka mynd</Text>
             </TouchableOpacity>
             <TouchableOpacity style={styles.attachButton} onPress={pickPhotos}>
-              <Ionicons name="images" size={16} color="#334155" />
+              <Ionicons name="images" size={16} color="#4F4C4C" />
               <Text style={styles.attachButtonText}>Velja mynd</Text>
             </TouchableOpacity>
           </View>
@@ -288,40 +288,40 @@ export default function ReadMessage() {
       )}
 
       <TouchableOpacity style={{ marginTop: 12 }} onPress={() => router.back()}>
-        <Text style={{ color: "#64748b", textAlign: "center" }}>← Til baka</Text>
+        <Text style={{ color: "#6B7C93", textAlign: "center" }}>← Til baka</Text>
       </TouchableOpacity>
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  muted: { color: "#94a3b8", textAlign: "center", marginTop: 40 },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 12 },
-  subject: { fontSize: 18, fontWeight: "700", color: "#0f172a" },
-  meta: { marginTop: 6, fontSize: 13, color: "#64748b", lineHeight: 18 },
-  divider: { height: 1, backgroundColor: "#f1f5f9", marginVertical: 12 },
-  body: { fontSize: 15, color: "#1e293b", lineHeight: 22 },
-  attHeader: { fontWeight: "700", color: "#334155", marginBottom: 8 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  muted: { color: "#9FB3CC", textAlign: "center", marginTop: 40 },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 12 },
+  subject: { fontSize: 18, fontWeight: "700", color: "#2F5F9E" },
+  meta: { marginTop: 6, fontSize: 13, color: "#6B7C93", lineHeight: 18 },
+  divider: { height: 1, backgroundColor: "#EEF4FB", marginVertical: 12 },
+  body: { fontSize: 15, color: "#4F4C4C", lineHeight: 22 },
+  attHeader: { fontWeight: "700", color: "#4F4C4C", marginBottom: 8 },
   attImage: { width: "100%", height: 200, borderRadius: 10, marginBottom: 8 },
-  attFile: { backgroundColor: "#f8fafc", borderRadius: 10, padding: 12, marginBottom: 6 },
-  attFileName: { color: "#2563eb", fontWeight: "600" },
-  replyLabel: { fontWeight: "600", color: "#334155", marginBottom: 8 },
+  attFile: { backgroundColor: "#F5F9FD", borderRadius: 10, padding: 12, marginBottom: 6 },
+  attFileName: { color: "#558ED2", fontWeight: "600" },
+  replyLabel: { fontWeight: "600", color: "#4F4C4C", marginBottom: 8 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     minHeight: 100,
     textAlignVertical: "top",
     fontSize: 15,
   },
-  button: { backgroundColor: "#2563eb", borderRadius: 12, paddingVertical: 14, alignItems: "center" },
+  button: { backgroundColor: "#558ED2", borderRadius: 12, paddingVertical: 14, alignItems: "center" },
   buttonRow: { flexDirection: "row", justifyContent: "center", gap: 7 },
   buttonText: { color: "#fff", fontWeight: "700", fontSize: 15 },
   photoRow: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 10 },
   photoWrap: { position: "relative" },
-  photo: { width: 76, height: 76, borderRadius: 10, backgroundColor: "#f1f5f9" },
+  photo: { width: 76, height: 76, borderRadius: 10, backgroundColor: "#EEF4FB" },
   photoRemove: {
     position: "absolute",
     top: 3,
@@ -347,19 +347,19 @@ const styles = StyleSheet.create({
   attachButton: {
     flex: 1,
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     paddingVertical: 11,
     alignItems: "center",
     justifyContent: "center",
     flexDirection: "row",
     gap: 6,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
-  attachButtonText: { color: "#334155", fontWeight: "600", fontSize: 13 },
-  buttonDanger: { borderWidth: 1, borderColor: "#fecaca", borderRadius: 12, paddingVertical: 14, paddingHorizontal: 16, alignItems: "center", backgroundColor: "#fff" },
+  attachButtonText: { color: "#4F4C4C", fontWeight: "600", fontSize: 13 },
+  buttonDanger: { borderWidth: 1, borderColor: "#fecaca", borderRadius: 12, paddingVertical: 14, paddingHorizontal: 16, alignItems: "center", backgroundColor: "rgba(255,255,255,0.82)" },
   buttonDangerText: { color: "#dc2626", fontWeight: "700", fontSize: 15 },
-  buttonGhost: { borderWidth: 1, borderColor: "#cbd5e1", borderRadius: 12, paddingVertical: 14, paddingHorizontal: 16 },
-  buttonGhostText: { color: "#475569", fontWeight: "600" },
+  buttonGhost: { borderWidth: 1, borderColor: "#BDD5F0", borderRadius: 12, paddingVertical: 14, paddingHorizontal: 16 },
+  buttonGhostText: { color: "#4F4C4C", fontWeight: "600" },
   disabled: { opacity: 0.5 },
 });

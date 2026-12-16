@@ -181,7 +181,7 @@ export default function PhotoAnnotator({
                   width: Math.max(p.width, 4),
                   height: Math.max(p.width, 4),
                   borderRadius: p.width,
-                  backgroundColor: pen.label === p.label ? "#fff" : "#334155",
+                  backgroundColor: pen.label === p.label ? "#fff" : "#4F4C4C",
                 }}
               />
             </TouchableOpacity>
@@ -227,7 +227,7 @@ export default function PhotoAnnotator({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#0f172a",
+    backgroundColor: "#2F5F9E",
     alignItems: "center",
     paddingTop: 60,
     paddingHorizontal: 12,
@@ -246,25 +246,25 @@ const styles = StyleSheet.create({
     borderColor: "#fff",
     transform: [{ scale: 1.15 }],
   },
-  toolDivider: { width: 1, height: 28, backgroundColor: "#334155", marginHorizontal: 4 },
+  toolDivider: { width: 1, height: 28, backgroundColor: "#4F4C4C", marginHorizontal: 4 },
   penButton: {
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: "#e2e8f0",
+    backgroundColor: "#D7E4F4",
     alignItems: "center",
     justifyContent: "center",
   },
-  penButtonActive: { backgroundColor: "#2563eb" },
+  penButtonActive: { backgroundColor: "#558ED2" },
   actionRow: { flexDirection: "row", gap: 10, marginTop: 16 },
   ghostButton: {
     borderWidth: 1,
-    borderColor: "#475569",
+    borderColor: "#4F4C4C",
     borderRadius: 10,
     paddingVertical: 9,
     paddingHorizontal: 16,
   },
-  ghostText: { color: "#cbd5e1", fontWeight: "600", fontSize: 13 },
+  ghostText: { color: "#BDD5F0", fontWeight: "600", fontSize: 13 },
   bottomRow: {
     flexDirection: "row",
     gap: 10,
@@ -275,15 +275,15 @@ const styles = StyleSheet.create({
   cancelButton: {
     flex: 1,
     borderWidth: 1,
-    borderColor: "#475569",
+    borderColor: "#4F4C4C",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",
   },
-  cancelText: { color: "#cbd5e1", fontWeight: "700" },
+  cancelText: { color: "#BDD5F0", fontWeight: "700" },
   saveButton: {
     flex: 2,
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",

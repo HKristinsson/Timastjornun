@@ -166,7 +166,7 @@ export default function Compose() {
             style={styles.pickerToggle}
             onPress={() => setShowPicker((v) => !v)}
           >
-            <Ionicons name="people" size={16} color="#334155" />
+            <Ionicons name="people" size={16} color="#4F4C4C" />
             <Text style={styles.pickerToggleText}>
               {showPicker ? "Fela lista" : "Velja af lista samstarfsmanna"}
             </Text>
@@ -263,11 +263,11 @@ export default function Compose() {
         )}
         <View style={{ flexDirection: "row", gap: 8 }}>
           <TouchableOpacity style={styles.attachButton} onPress={takePhoto}>
-            <Ionicons name="camera" size={16} color="#334155" />
+            <Ionicons name="camera" size={16} color="#4F4C4C" />
             <Text style={styles.attachButtonText}>Taka mynd</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.attachButton} onPress={pickPhotos}>
-            <Ionicons name="images" size={16} color="#334155" />
+            <Ionicons name="images" size={16} color="#4F4C4C" />
             <Text style={styles.attachButtonText}>Velja mynd</Text>
           </TouchableOpacity>
         </View>
@@ -286,65 +286,65 @@ export default function Compose() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16 },
-  label: { fontWeight: "600", color: "#334155", marginBottom: 6, marginTop: 12 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16 },
+  label: { fontWeight: "600", color: "#4F4C4C", marginBottom: 6, marginTop: 12 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     fontSize: 15,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
   textarea: { minHeight: 140, textAlignVertical: "top" },
-  hint: { fontSize: 12, color: "#94a3b8", marginTop: 6 },
+  hint: { fontSize: 12, color: "#9FB3CC", marginTop: 6 },
   chipRow: { flexDirection: "row", flexWrap: "wrap", gap: 6, marginBottom: 8 },
   chip: {
-    backgroundColor: "#dbeafe",
+    backgroundColor: "#BDD5F0",
     borderRadius: 999,
     paddingVertical: 6,
     paddingHorizontal: 12,
   },
-  chipText: { color: "#2563eb", fontWeight: "600", fontSize: 13 },
+  chipText: { color: "#558ED2", fontWeight: "600", fontSize: 13 },
   pickerToggle: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
     marginBottom: 8,
     flexDirection: "row",
     alignItems: "center",
     gap: 7,
   },
-  pickerToggleText: { color: "#334155", fontWeight: "600", fontSize: 14 },
+  pickerToggleText: { color: "#4F4C4C", fontWeight: "600", fontSize: 14 },
   pickerList: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     marginBottom: 8,
     maxHeight: 260,
     overflow: "hidden",
   },
   pickerRow: { flexDirection: "row", alignItems: "center", gap: 10, padding: 12 },
-  pickerRowBorder: { borderTopWidth: 1, borderTopColor: "#f1f5f9" },
+  pickerRowBorder: { borderTopWidth: 1, borderTopColor: "#EEF4FB" },
   checkbox: {
     width: 22,
     height: 22,
     borderRadius: 6,
     borderWidth: 1.5,
-    borderColor: "#cbd5e1",
+    borderColor: "#BDD5F0",
     alignItems: "center",
     justifyContent: "center",
   },
-  checkboxOn: { backgroundColor: "#2563eb", borderColor: "#2563eb" },
+  checkboxOn: { backgroundColor: "#558ED2", borderColor: "#558ED2" },
   checkmark: { color: "#fff", fontWeight: "800", fontSize: 13 },
-  pickerName: { fontSize: 14, fontWeight: "600", color: "#0f172a" },
-  pickerEmail: { fontSize: 12, color: "#94a3b8" },
+  pickerName: { fontSize: 14, fontWeight: "600", color: "#2F5F9E" },
+  pickerEmail: { fontSize: 12, color: "#9FB3CC" },
   photoRow: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginBottom: 8 },
   photoWrap: { position: "relative" },
-  photo: { width: 92, height: 92, borderRadius: 10, backgroundColor: "#f1f5f9" },
+  photo: { width: 92, height: 92, borderRadius: 10, backgroundColor: "#EEF4FB" },
   photoRemove: {
     position: "absolute",
     top: 4,
@@ -370,18 +370,18 @@ const styles = StyleSheet.create({
   attachButton: {
     flex: 1,
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     paddingVertical: 12,
     alignItems: "center",
     justifyContent: "center",
     flexDirection: "row",
     gap: 6,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
-  attachButtonText: { color: "#334155", fontWeight: "600", fontSize: 14 },
+  attachButtonText: { color: "#4F4C4C", fontWeight: "600", fontSize: 14 },
   button: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",

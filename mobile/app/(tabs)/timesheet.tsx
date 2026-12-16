@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { View, Text, FlatList, StyleSheet, ActivityIndicator } from "react-native";
 import { supabase } from "@/lib/supabase";
+import GradientBg from "@/components/GradientBg";
 
 interface Entry {
   id: string;
@@ -48,6 +49,7 @@ export default function Timesheet() {
   }
 
   return (
+    <GradientBg>
     <FlatList
       style={styles.list}
       data={entries}
@@ -82,16 +84,19 @@ export default function Timesheet() {
         </View>
       )}
     />
+    </GradientBg>
   );
 }
 
 const styles = StyleSheet.create({
   center: { flex: 1, justifyContent: "center", alignItems: "center" },
-  list: { backgroundColor: "#f8fafc", padding: 16 },
+  list: { backgroundColor: "transparent", padding: 16 },
   total: { fontSize: 16, fontWeight: "600", marginBottom: 12 },
-  muted: { color: "#94a3b8", textAlign: "center", marginTop: 40 },
+  muted: { color: "#9FB3CC", textAlign: "center", marginTop: 40 },
   row: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
     borderRadius: 12,
     padding: 14,
     marginBottom: 10,
@@ -99,8 +104,8 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
   },
   proj: { fontSize: 15, fontWeight: "600" },
-  task: { fontSize: 13, fontWeight: "600", color: "#2563eb", marginTop: 1 },
-  date: { color: "#64748b", marginTop: 2, fontSize: 13 },
+  task: { fontSize: 13, fontWeight: "600", color: "#558ED2", marginTop: 1 },
+  date: { color: "#6B7C93", marginTop: 2, fontSize: 13 },
   hours: { fontSize: 15, fontWeight: "600" },
-  status: { color: "#64748b", fontSize: 13, marginTop: 2 },
+  status: { color: "#6B7C93", fontSize: 13, marginTop: 2 },
 });

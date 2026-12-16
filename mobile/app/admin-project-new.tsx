@@ -150,7 +150,7 @@ export default function AdminProjectNew() {
                 <Circle
                   center={pin}
                   radius={radiusM}
-                  strokeColor="#2563eb"
+                  strokeColor="#558ED2"
                   fillColor="rgba(37,99,235,0.15)"
                 />
               </>
@@ -158,7 +158,7 @@ export default function AdminProjectNew() {
           </MapView>
         </View>
         <TouchableOpacity style={styles.myLocation} onPress={useMyLocation}>
-          <Ionicons name="locate" size={16} color="#2563eb" />
+          <Ionicons name="locate" size={16} color="#558ED2" />
           <Text style={styles.myLocationText}>Nota mína staðsetningu</Text>
         </TouchableOpacity>
 
@@ -183,7 +183,7 @@ export default function AdminProjectNew() {
           <Switch
             value={open}
             onValueChange={setOpen}
-            trackColor={{ true: "#2563eb", false: "#cbd5e1" }}
+            trackColor={{ true: "#558ED2", false: "#BDD5F0" }}
           />
         </View>
 
@@ -193,7 +193,7 @@ export default function AdminProjectNew() {
           style={styles.managerToggle}
           onPress={() => setShowManagers((v) => !v)}
         >
-          <Ionicons name="person-outline" size={16} color="#334155" />
+          <Ionicons name="person-outline" size={16} color="#4F4C4C" />
           <Text style={styles.managerToggleText}>
             {managerId
               ? managers.find((m) => m.id === managerId)?.email ?? "Valinn"
@@ -202,7 +202,7 @@ export default function AdminProjectNew() {
           <Ionicons
             name={showManagers ? "chevron-up" : "chevron-down"}
             size={16}
-            color="#94a3b8"
+            color="#9FB3CC"
           />
         </TouchableOpacity>
         {showManagers && (
@@ -265,73 +265,73 @@ export default function AdminProjectNew() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16, marginBottom: 30 },
-  label: { fontWeight: "600", color: "#334155", marginBottom: 6, marginTop: 12 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16, marginBottom: 30 },
+  label: { fontWeight: "600", color: "#4F4C4C", marginBottom: 6, marginTop: 12 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     fontSize: 15,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
   mapWrap: {
     height: 260,
     borderRadius: 12,
     overflow: "hidden",
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
   },
   myLocation: {
     marginTop: 8,
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     paddingVertical: 11,
     alignItems: "center",
     justifyContent: "center",
     flexDirection: "row",
     gap: 6,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
-  myLocationText: { color: "#2563eb", fontWeight: "600" },
+  myLocationText: { color: "#558ED2", fontWeight: "600" },
   openRow: {
     flexDirection: "row",
     alignItems: "center",
     gap: 12,
     marginTop: 16,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 12,
     padding: 14,
   },
-  openTitle: { fontWeight: "700", color: "#0f172a", fontSize: 15 },
-  openSub: { color: "#64748b", fontSize: 12.5, marginTop: 3, lineHeight: 17 },
+  openTitle: { fontWeight: "700", color: "#2F5F9E", fontSize: 15 },
+  openSub: { color: "#6B7C93", fontSize: 12.5, marginTop: 3, lineHeight: 17 },
   managerToggle: {
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
-  managerToggleText: { flex: 1, color: "#334155", fontWeight: "500", fontSize: 14 },
+  managerToggleText: { flex: 1, color: "#4F4C4C", fontWeight: "500", fontSize: 14 },
   managerList: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     marginTop: 6,
     maxHeight: 220,
     overflow: "hidden",
   },
-  managerRow: { padding: 12, borderTopWidth: 1, borderTopColor: "#f1f5f9" },
-  managerRowActive: { backgroundColor: "#eff6ff" },
-  managerText: { fontSize: 14, color: "#334155" },
-  managerTextActive: { color: "#2563eb", fontWeight: "700" },
+  managerRow: { padding: 12, borderTopWidth: 1, borderTopColor: "#EEF4FB" },
+  managerRowActive: { backgroundColor: "#DCE9F8" },
+  managerText: { fontSize: 14, color: "#4F4C4C" },
+  managerTextActive: { color: "#558ED2", fontWeight: "700" },
   button: {
     backgroundColor: "#16a34a",
     borderRadius: 12,
@@ -344,5 +344,5 @@ const styles = StyleSheet.create({
   },
   buttonText: { color: "#fff", fontWeight: "700", fontSize: 16 },
   disabled: { opacity: 0.5 },
-  hint: { color: "#94a3b8", fontSize: 12, textAlign: "center", marginTop: 8 },
+  hint: { color: "#9FB3CC", fontSize: 12, textAlign: "center", marginTop: 8 },
 });

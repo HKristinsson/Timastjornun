@@ -17,6 +17,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { supabase } from "@/lib/supabase";
 import { employeePhotoUrl } from "@/lib/mail";
 import ThemeIcon from "@/components/ThemeIcon";
+import GradientBg from "@/components/GradientBg";
 
 interface OverviewPerson {
   employee_id: string;
@@ -144,6 +145,7 @@ export default function AdminOverview() {
   }
 
   return (
+    <GradientBg>
     <ScrollView
       style={styles.container}
       contentContainerStyle={{ padding: 16 }}
@@ -331,15 +333,16 @@ export default function AdminOverview() {
         )}
       </View>
     </ScrollView>
+    </GradientBg>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
+  container: { flex: 1, backgroundColor: "transparent" },
   center: { flex: 1, justifyContent: "center", alignItems: "center" },
-  muted: { color: "#94a3b8" },
+  muted: { color: "#9FB3CC" },
   mapButton: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 14,
     paddingVertical: 16,
     alignItems: "center",
@@ -354,7 +357,9 @@ const styles = StyleSheet.create({
   actionButton: {
     flexBasis: "47%",
     flexGrow: 1,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
     borderRadius: 14,
     paddingVertical: 14,
     alignItems: "center",
@@ -381,31 +386,33 @@ const styles = StyleSheet.create({
     borderRadius: 9,
     paddingVertical: 8,
     paddingHorizontal: 14,
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.82)",
   },
   rejectText: { color: "#dc2626", fontWeight: "700", fontSize: 13 },
-  actionText: { fontSize: 12, fontWeight: "600", color: "#334155", textAlign: "center" },
+  actionText: { fontSize: 12, fontWeight: "600", color: "#4F4C4C", textAlign: "center" },
   sectionTitle: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#334155",
+    color: "#4F4C4C",
   },
   card: {
-    backgroundColor: "#fff",
+    backgroundColor: "rgba(255,255,255,0.72)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.9)",
     borderRadius: 14,
     padding: 14,
     marginBottom: 18,
   },
   row: { flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 8 },
-  rowBorder: { borderTopWidth: 1, borderTopColor: "#f1f5f9" },
-  avatar: { width: 42, height: 42, borderRadius: 21, backgroundColor: "#e2e8f0" },
+  rowBorder: { borderTopWidth: 1, borderTopColor: "#EEF4FB" },
+  avatar: { width: 42, height: 42, borderRadius: 21, backgroundColor: "#D7E4F4" },
   avatarFallback: {
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
   },
   avatarText: { color: "#fff", fontWeight: "700", fontSize: 14 },
-  name: { fontSize: 15, fontWeight: "600", color: "#0f172a" },
-  sub: { fontSize: 13, color: "#64748b", marginTop: 1 },
+  name: { fontSize: 15, fontWeight: "600", color: "#2F5F9E" },
+  sub: { fontSize: 13, color: "#6B7C93", marginTop: 1 },
   time: { fontSize: 12, color: "#16a34a", fontWeight: "600" },
 });

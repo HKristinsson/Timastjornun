@@ -9,6 +9,7 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { supabase } from "@/lib/supabase";
+import GradientBg from "@/components/GradientBg";
 
 // MVP: netfang + lykilorð til prófunar.
 // Framtíð (skv. hönnun): OTP á síma við nýskráningu + PIN daglega.
@@ -32,9 +33,11 @@ export default function Login() {
   }
 
   return (
+    <GradientBg>
     <View style={styles.container}>
-      <Text style={styles.logo}>Tímastjórnun</Text>
+      <Text style={styles.logo}>Tímaverk</Text>
       <Text style={styles.subtitle}>Innskráning starfsmanns</Text>
+      <View style={styles.card}>
 
       <TextInput
         style={styles.input}
@@ -61,18 +64,31 @@ export default function Login() {
           <Text style={styles.buttonText}>Innskrá</Text>
         )}
       </TouchableOpacity>
+      </View>
     </View>
+    </GradientBg>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, justifyContent: "center", padding: 24, backgroundColor: "#f8fafc" },
-  logo: { fontSize: 28, fontWeight: "700", color: "#2563eb", textAlign: "center" },
-  subtitle: { fontSize: 14, color: "#64748b", textAlign: "center", marginBottom: 28 },
-  input: {
-    backgroundColor: "#fff",
+  container: { flex: 1, justifyContent: "center", padding: 24 },
+  card: {
+    backgroundColor: "rgba(255,255,255,0.65)",
     borderWidth: 1,
-    borderColor: "#cbd5e1",
+    borderColor: "rgba(255,255,255,0.9)",
+    borderRadius: 20,
+    padding: 20,
+    shadowColor: "#2F5F9E",
+    shadowOpacity: 0.1,
+    shadowRadius: 14,
+    shadowOffset: { width: 0, height: 6 },
+  },
+  logo: { fontSize: 28, fontWeight: "700", color: "#558ED2", textAlign: "center" },
+  subtitle: { fontSize: 14, color: "#6B7C93", textAlign: "center", marginBottom: 28 },
+  input: {
+    backgroundColor: "rgba(255,255,255,0.82)",
+    borderWidth: 1,
+    borderColor: "#BDD5F0",
     borderRadius: 10,
     paddingHorizontal: 14,
     paddingVertical: 12,
@@ -80,7 +96,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
   },
   button: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 10,
     paddingVertical: 14,
     alignItems: "center",

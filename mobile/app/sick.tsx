@@ -77,7 +77,7 @@ export default function Sick() {
             <Ionicons
               name="medkit-outline"
               size={15}
-              color={kind === "sick" ? "#2563eb" : "#94a3b8"}
+              color={kind === "sick" ? "#558ED2" : "#9FB3CC"}
             />
             <Text style={[styles.kindText, kind === "sick" && styles.kindTextActive]}>
               Veikindi
@@ -90,7 +90,7 @@ export default function Sick() {
             <Ionicons
               name="sunny-outline"
               size={15}
-              color={kind === "vacation" ? "#2563eb" : "#94a3b8"}
+              color={kind === "vacation" ? "#558ED2" : "#9FB3CC"}
             />
             <Text style={[styles.kindText, kind === "vacation" && styles.kindTextActive]}>
               Sumarfrí
@@ -177,9 +177,9 @@ export default function Sick() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#f1f5f9" },
-  card: { backgroundColor: "#fff", borderRadius: 14, padding: 16 },
-  kindTabs: { flexDirection: "row", backgroundColor: "#e2e8f0", borderRadius: 12, padding: 4 },
+  container: { flex: 1, backgroundColor: "#EEF4FB" },
+  card: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 14, padding: 16 },
+  kindTabs: { flexDirection: "row", backgroundColor: "#D7E4F4", borderRadius: 12, padding: 4 },
   kindTab: {
     flex: 1,
     paddingVertical: 9,
@@ -189,34 +189,34 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     gap: 6,
   },
-  kindTabActive: { backgroundColor: "#fff" },
-  kindText: { fontWeight: "600", color: "#64748b" },
-  kindTextActive: { color: "#0f172a" },
-  label: { fontWeight: "600", color: "#334155", marginBottom: 6, marginTop: 10 },
+  kindTabActive: { backgroundColor: "rgba(255,255,255,0.82)" },
+  kindText: { fontWeight: "600", color: "#6B7C93" },
+  kindTextActive: { color: "#2F5F9E" },
+  label: { fontWeight: "600", color: "#4F4C4C", marginBottom: 6, marginTop: 10 },
   input: {
     borderWidth: 1,
-    borderColor: "#e2e8f0",
+    borderColor: "#D7E4F4",
     borderRadius: 10,
     padding: 12,
     fontSize: 15,
-    backgroundColor: "#f8fafc",
+    backgroundColor: "#F5F9FD",
   },
   button: {
-    backgroundColor: "#2563eb",
+    backgroundColor: "#558ED2",
     borderRadius: 12,
     paddingVertical: 15,
     alignItems: "center",
     marginTop: 16,
   },
   buttonText: { color: "#fff", fontWeight: "700", fontSize: 16 },
-  section: { fontWeight: "700", color: "#334155", marginTop: 20, marginBottom: 8 },
-  muted: { color: "#94a3b8" },
-  rowCard: { backgroundColor: "#fff", borderRadius: 12, padding: 14, marginBottom: 8 },
+  section: { fontWeight: "700", color: "#4F4C4C", marginTop: 20, marginBottom: 8 },
+  muted: { color: "#9FB3CC" },
+  rowCard: { backgroundColor: "rgba(255,255,255,0.82)", borderRadius: 12, padding: 14, marginBottom: 8 },
   statusBadge: { borderRadius: 7, paddingHorizontal: 8, paddingVertical: 3, marginLeft: "auto" },
   statusApproved: { backgroundColor: "#f0fdf4" },
   statusRejected: { backgroundColor: "#fef2f2" },
   statusPending: { backgroundColor: "#fffbeb" },
   statusText: { fontSize: 11.5, fontWeight: "700" },
-  rowTitle: { fontWeight: "600", color: "#0f172a" },
-  rowNote: { marginTop: 2, color: "#64748b", fontSize: 13 },
+  rowTitle: { fontWeight: "600", color: "#2F5F9E" },
+  rowNote: { marginTop: 2, color: "#6B7C93", fontSize: 13 },
 });
